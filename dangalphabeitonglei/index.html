@@ -1,0 +1,829 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>当alpha被同类标记后_ABO文学同人创作_即时互动阅读站</title>
+<meta name="description" content="当alpha被同类标记后，走进ABO同人创作与即时互动阅读站：最新章节、角色设定解析、读者互动与收藏推荐，都在这里。">
+<meta name="keywords" content="当alpha被同类标记后,ABO文学,同人创作,即时互动阅读">
+<meta name="theme-color" content="#24365e">
+<link rel="canonical" href="https://example.com/alpha-marked">
+<style>
+:root{
+  --brand:#2f4f8f;
+  --brand-deep:#1f3566;
+  --accent:#e2734a;
+  --accent-soft:#fbe7de;
+  --ink:#1d2433;
+  --ink-soft:#4c5568;
+  --line:#dfe4ee;
+  --bg:#f5f7fb;
+  --white:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(31,53,102,.10);
+  --shadow-hover:0 16px 40px rgba(31,53,102,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul,ol{padding-left:1.2em}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.5rem,1.2rem + 1.2vw,2.1rem)}
+h3{font-size:clamp(1.12rem,1rem + .5vw,1.35rem)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+/* 顶部提示条 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-deep),var(--brand));
+  color:#e8eefb;
+  font-size:.85rem;
+  padding:.5rem 1rem;
+  text-align:center;
+}
+.topbar strong{color:#ffd9c6}
+
+/* 导航 */
+.header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1200px;margin:0 auto;
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 1rem;
+}
+.logo{
+  font-weight:800;font-size:clamp(1rem,.9rem + .4vw,1.2rem);
+  color:var(--brand-deep);letter-spacing:.02em;
+  display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+}
+.logo .dot{
+  width:.7rem;height:.7rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),#f0a37f);
+  box-shadow:0 0 0 4px var(--accent-soft);
+}
+.nav-links{
+  display:flex;gap:.2rem;margin-left:auto;align-items:center;
+  flex-wrap:wrap;
+}
+.nav-links a{
+  padding:.45rem .8rem;border-radius:999px;
+  color:var(--ink-soft);font-size:.92rem;
+  transition:.25s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--accent-soft);color:var(--brand-deep)}
+.nav-links a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .8rem;border-radius:10px;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-deep)}
+
+/* 搜索与筛选 */
+.tools{
+  max-width:1200px;margin:0 auto;padding:0 1rem 1rem;
+  display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;
+}
+.search-box{
+  flex:1 1 240px;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .4rem .3rem 1rem;
+}
+.search-box input{
+  flex:1;border:0;outline:0;background:transparent;
+  font-size:.95rem;color:var(--ink);padding:.35rem 0;
+}
+.search-box button{
+  border:0;border-radius:999px;background:var(--brand);color:#fff;
+  padding:.45rem 1rem;cursor:pointer;font-size:.88rem;transition:.2s;
+}
+.search-box button:hover{background:var(--brand-deep)}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.32rem .85rem;font-size:.83rem;cursor:pointer;
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.85rem;color:var(--ink-soft);width:100%}
+
+/* 主视觉 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 500px at 85% -10%,rgba(226,115,74,.22),transparent 60%),
+    linear-gradient(160deg,#eef3fb 0%,#e6edf9 55%,#f7f5f1 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:1200px;margin:0 auto;padding:clamp(2.2rem,5vw,4.5rem) 1rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.75rem,1.3rem + 2.4vw,3rem);
+  color:var(--brand-deep);letter-spacing:.01em;
+}
+.hero .lead{color:var(--ink-soft);font-size:clamp(1rem,.95rem + .3vw,1.12rem);max-width:38em}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.95rem;font-weight:600;cursor:pointer;border:1px solid transparent;
+  transition:.25s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.hero-card{
+  background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);
+  padding:.9rem;transform:rotate(1.2deg);
+}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+.hero-card figcaption{font-size:.82rem;color:var(--ink-soft);padding:.6rem .3rem 0}
+
+/* 通用区块 */
+.section{max-width:1200px;margin:0 auto;padding:clamp(2.2rem,4vw,3.6rem) 1rem}
+.section-head{margin-bottom:1.4rem}
+.section-head .kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:.14em;
+  color:var(--accent);font-weight:700;margin-bottom:.4rem;
+}
+.section-head p{color:var(--ink-soft);max-width:60em}
+.grid{display:grid;gap:1.1rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;transition:.3s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c9d5ec}
+.card h3{color:var(--brand-deep)}
+.card p{color:var(--ink-soft);font-size:.94rem}
+.card .meta{font-size:.8rem;color:#7a8399;margin-top:auto;padding-top:.6rem}
+.card-img{border-radius:12px;margin-bottom:.9rem;aspect-ratio:16/10;object-fit:cover}
+
+/* 数据条 */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  max-width:1200px;margin:0 auto;padding:0 1rem 2rem;
+}
+.stat{
+  background:linear-gradient(160deg,#fff,#eef2fa);
+  border:1px solid var(--line);border-radius:16px;padding:1.1rem;text-align:center;
+}
+.stat b{display:block;font-size:clamp(1.3rem,1.1rem + 1vw,1.9rem);color:var(--brand)}
+.stat span{font-size:.84rem;color:var(--ink-soft)}
+
+/* 剧情/条目列表 */
+.entries{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr)}
+.entry{
+  background:#fff;border:1px solid var(--line);border-radius:16px;
+  padding:1.1rem 1.2rem;display:flex;gap:1rem;transition:.3s;
+}
+.entry:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.entry .idx{
+  flex:0 0 auto;width:2.6rem;height:2.6rem;border-radius:12px;
+  display:grid;place-items:center;font-weight:800;color:#fff;
+  background:linear-gradient(135deg,var(--brand),#4a6db3);
+}
+.entry h3{margin-bottom:.25rem;font-size:1.05rem}
+.entry p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+/* 标签筛选结果 */
+.results{margin-top:1rem;display:grid;gap:1rem;grid-template-columns:repeat(3,1fr)}
+.result{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:.3s}
+.result:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.result .body{padding:1rem}
+.result .tag{font-size:.75rem;color:var(--accent);font-weight:700}
+.result h3{font-size:1.02rem;margin:.25rem 0 .4rem}
+.result p{font-size:.88rem;color:var(--ink-soft);margin:0}
+.empty{
+  grid-column:1/-1;padding:1.6rem;text-align:center;color:var(--ink-soft);
+  background:#fff;border:1px dashed var(--line);border-radius:16px;
+}
+
+/* 互动区 */
+.inter{
+  background:linear-gradient(160deg,#f0f4fc,#e9eef8);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.inter-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:1.4rem}
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+}
+.panel h3{color:var(--brand-deep)}
+.btn-row{display:flex;gap:.6rem;flex-wrap:wrap;margin:.8rem 0}
+.mini{
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:999px;padding:.45rem .95rem;font-size:.88rem;cursor:pointer;
+  transition:.2s;display:inline-flex;align-items:center;gap:.4rem;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand)}
+.mini.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.mini.faved{background:var(--brand);border-color:var(--brand);color:#fff}
+.comment{
+  border-bottom:1px solid var(--line);padding:.7rem 0;font-size:.9rem;color:var(--ink-soft);
+}
+.comment b{color:var(--ink)}
+.comment:last-child{border-bottom:0}
+
+/* FAQ */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:.9rem 1.1rem;margin-bottom:.7rem;transition:.25s;
+}
+.faq details[open]{border-color:var(--brand);box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;font-weight:700;color:var(--brand-deep);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--accent);font-weight:800}
+.faq details[open] summary::after{content:"－"}
+.faq p{margin:.7rem 0 0;color:var(--ink-soft);font-size:.93rem}
+
+/* 页脚 */
+.footer{
+  background:#1b2a48;color:#c8d4ea;padding:2.4rem 1rem 1.4rem;margin-top:1rem;
+}
+.footer-inner{
+  max-width:1200px;margin:0 auto;display:grid;gap:1.4rem;
+  grid-template-columns:1.4fr 1fr 1fr;
+}
+.footer h4{color:#fff;margin-bottom:.6rem}
+.footer a{color:#c8d4ea;font-size:.9rem;display:block;padding:.18rem 0}
+.footer a:hover{color:#ffd9c6}
+.footer .copy{
+  max-width:1200px;margin:1.4rem auto 0;padding-top:1rem;
+  border-top:1px solid rgba(255,255,255,.14);font-size:.82rem;color:#94a5c4;
+}
+
+/* Toast 与 弹窗 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1b2a48;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(20,28,44,.55);
+  display:none;place-items:center;padding:1rem;z-index:100;
+}
+.modal.open{display:grid}
+.modal-box{
+  background:#fff;border-radius:var(--radius);max-width:460px;width:100%;
+  padding:1.5rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal-box h3{color:var(--brand-deep)}
+.modal-box .btn{margin-top:.4rem}
+
+/* 回到顶部 */
+.totop{
+  position:fixed;right:1rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:.3s;z-index:70;box-shadow:var(--shadow);
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand-deep)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.4rem}
+  .hero-card{transform:none;max-width:520px}
+  .g3,.results{grid-template-columns:repeat(2,1fr)}
+  .inter-grid{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;width:100%;flex-direction:column;align-items:stretch;
+    margin-top:.6rem;padding:.4rem 0;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.6rem .8rem;border-radius:10px}
+  .nav-wrap{flex-wrap:wrap}
+  .g3,.g2,.entries,.results,.stats{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-inner{grid-template-columns:1fr}
+  .section{padding:1.8rem 1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">当alpha被同类标记后 · 同人创作互动阅读站　<strong>本周新增章节 12 篇</strong>　更新至 2026-12-03</div>
+
+<header class="header">
+  <div class="nav-wrap">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>当alpha被同类标记后</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#story" class="active">故事梗概</a>
+      <a href="#world">世界观设定</a>
+      <a href="#entries">章节条目</a>
+      <a href="#works">作品筛选</a>
+      <a href="#interact">读者互动</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+  <div class="tools">
+    <form class="search-box" id="searchForm" role="search" onsubmit="return false">
+      <input type="search" id="searchInput" placeholder="搜索章节、角色或设定关键词" aria-label="站内搜索">
+      <button type="submit">搜索</button>
+    </form>
+    <div class="chips" id="chips" role="group" aria-label="标签筛选">
+      <button class="chip on" data-tag="全部">全部</button>
+      <button class="chip" data-tag="标记">标记</button>
+      <button class="chip" data-tag="悬疑">悬疑</button>
+      <button class="chip" data-tag="成长">成长</button>
+      <button class="chip" data-tag="群像">群像</button>
+    </div>
+    <p class="filter-note" id="filterNote">共 6 篇作品，当前显示全部。</p>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <h1 id="heroTitle">当alpha被同类标记后</h1>
+        <p class="lead">一次意料之外的标记，让一位向来以克制著称的alpha陷入进退两难。这个站点收录关于《当alpha被同类标记后》的全部设定解析、章节连载与读者讨论，从信息素机制到权力关系，从个人成长到群体秩序，一站读尽。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">开始阅读作品</a>
+          <a class="btn btn-ghost" href="#world">了解世界观</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="夜色中的山谷与雾气，呼应《当alpha被同类标记后》中信息素弥漫的叙事氛围" loading="lazy">
+        <figcaption>夜雾与山谷——对应当alpha被同类标记后故事里压抑而缄默的开篇场景。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="stats" aria-label="站点数据">
+    <div class="stat"><b>186</b><span>在架章节与设定</span></div>
+    <div class="stat"><b>4.2万</b><span>累计阅读人次</span></div>
+    <div class="stat"><b>27</b><span>固定角色档案</span></div>
+    <div class="stat"><b>12</b><span>本周新增章节</span></div>
+  </div>
+
+  <section class="section" id="story" aria-labelledby="storyTitle">
+    <div class="section-head">
+      <span class="kicker">STORY</span>
+      <h2 id="storyTitle">故事梗概：一次标记掀动的秩序</h2>
+      <p>《当alpha被同类标记后》围绕一场越界的标记展开。故事并不急于把冲突推向顶点，而是把镜头停留在标记之后那些缓慢的、几乎无声的变化上：习惯被打乱的作息，被重新计算的社交距离，还有两个alpha之间无法用常规礼貌化解的僵持。</p>
+    </div>
+    <div class="grid g3">
+      <article class="card">
+        <h3>开端：越界的那一夜</h3>
+        <p>一场失控的争执之后，标记在混乱中落下。主角醒来时最先注意到的不是身体的不适，而是气味秩序被彻底改写的怪异感——他熟悉的世界忽然多了一种不属于自己的味道。</p>
+        <div class="meta">第 1—12 章</div>
+      </article>
+      <article class="card">
+        <h3>发展：谈判与试探</h3>
+        <p>双方试图以最冷静的方式处理这桩意外。契约、期限、保密条款被逐条写下，然而每一场谈判都因为彼此的信息素而产生偏移。当alpha被同类标记后的第一课，是承认自己并不如想象中那样可控。</p>
+        <div class="meta">第 13—34 章</div>
+      </article>
+      <article class="card">
+        <h3>转折：第三方介入</h3>
+        <p>一封匿名信把这件事推到公众视野边缘。部门内部的权力格局随之一变，原本只是两人之间的麻烦，开始牵连到更多人的立场与选择。</p>
+        <div class="meta">第 35—58 章</div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="world" aria-labelledby="worldTitle">
+    <div class="section-head">
+      <span class="kicker">WORLD</span>
+      <h2 id="worldTitle">世界观设定：标记、信息素与秩序</h2>
+      <p>为了让《当alpha被同类标记后》的情节站得住脚，设定层面做了三层搭扣：生理机制、社会规则与个体心理。读者可以先看下面三块，再进入连载区域。</p>
+    </div>
+    <div class="grid g2">
+      <article class="card">
+        <h3>一、标记的生理层面</h3>
+        <p>标记并非简单的宣告，而是信息素层面的长期渗透。同类之间的标记在设定中被视为极低概率事件，它不稳定、易反复，且会持续影响当事人的情绪阈值。正文里提到“气味像一间没人打扫的房间”，正是对这种状态的形象描述。</p>
+        <p>标记之后，两位当事人的信息素会产生部分混合，这使得他们能比旁人更敏锐地感知彼此。作者借此设计了不少细节：走廊尽头的脚步声、关门时残留的气味层次，都成为推动叙事的线索。</p>
+      </article>
+      <article class="card">
+        <h3>二、社会规则的层面</h3>
+        <p>在故事的社会构架中，标记关系到身份、权限与信任评级。同类标记通常被记录在案，需要通过申诉或备案来处理。这套流程既有形式感，也留出了大量可以被钻的空子，正是剧情张力的来源。</p>
+        <p>当alpha被同类标记后在档案上留下的痕迹，会直接影响其参与公共事务的资格。这一点让原本私人的事件迅速上升到制度层面，也让两位主角不得不面对比彼此更复杂的东西。</p>
+      </article>
+      <article class="card">
+        <h3>三、个体心理的层面</h3>
+        <p>主角并不否认自己的动摇，他只是拒绝承认这种动摇是“失控”的结果。故事用了大量篇幅描写他如何在镜子前练习表情、如何在办公室里维持平稳的语速，这些细节让角色更接近现实中的普通人。</p>
+        <p>与之对照的另一位主角则更坦率，也更粗糙。他愿意把话说到底，甚至在争执中主动暴露弱点。这种对照构成了故事的情绪基调：克制与直白互相消耗，也互相支撑。</p>
+      </article>
+      <article class="card">
+        <h3>四、场景与氛围设计</h3>
+        <p>全篇的场景以冷色为主：走廊、档案室、清晨的车站、雨后的天台。这些空间都带有一定的封闭感，让读者能够直观感到角色所处的压力环境。</p>
+        <p>作者在注释中说明，选择这些场景是为了让“标记”这件事显得更具体：它不是浪漫的烟花，而是一间需要通风的房间，一段需要重新测量的距离。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="entries" aria-labelledby="entriesTitle">
+    <div class="section-head">
+      <span class="kicker">CHAPTERS</span>
+      <h2 id="entriesTitle">章节条目速览</h2>
+      <p>以下条目按叙事阶段整理，便于快速定位《当alpha被同类标记后》的关键节点。每条都对应一段可独立阅读的片段，适合碎片时间翻阅。</p>
+    </div>
+    <div class="entries">
+      <article class="entry">
+        <div class="idx">01</div>
+        <div>
+          <h3>气味档案的第一页</h3>
+          <p>一份被临时调取的档案，让两位主角第一次在制度语言里看到彼此。条目以冷峻的公文腔写成，却藏着大量未言明的情绪。</p>
+        </div>
+      </article>
+      <article class="entry">
+        <div class="idx">02</div>
+        <div>
+          <h3>三小时谈判记录</h3>
+          <p>一份逐字稿式的章节，记录两人对“标记处置方案”的争论。纸张上的措辞越礼貌，语气里的火气越明显。</p>
+        </div>
+      </article>
+      <article class="entry">
+        <div class="idx">03</div>
+        <div>
+          <h3>天台上的静默</h3>
+          <p>标记后的第五个夜晚。两人在楼顶各站一端，谁都没有先开口。风把气味吹散，也把话说了一半。</p>
+        </div>
+      </article>
+      <article class="entry">
+        <div class="idx">04</div>
+        <div>
+          <h3>匿名信的落点</h3>
+          <p>转折章节。匿名信被投递到不该收到它的人手里，局势从私人纠纷升级为公共议题。</p>
+        </div>
+      </article>
+      <article class="entry">
+        <div class="idx">05</div>
+        <div>
+          <h3>复核会议</h3>
+          <p>群像章节，多位配角依次发言。每个人的立场都可以理解，也都有私心，这是本作最受讨论的一节。</p>
+        </div>
+      </article>
+      <article class="entry">
+        <div class="idx">06</div>
+        <div>
+          <h3>重写一页档案</h3>
+          <p>收束章节。主角亲手修改了档案中关于标记的描述，把被动承受改成主动记录。</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="works" aria-labelledby="worksTitle">
+    <div class="section-head">
+      <span class="kicker">WORKS</span>
+      <h2 id="worksTitle">作品筛选：按标签找到你想读的那一篇</h2>
+      <p>使用上方的搜索框或标签即可实时筛选。筛选结果会随输入即时更新，无需刷新页面。所有作品均围绕《当alpha被同类标记后》的核心命题展开。</p>
+    </div>
+    <div class="results" id="results">
+      <article class="result" data-tag="标记 悬疑" data-key="越界之夜 档案 信息素 标记">
+        <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=700&q=70" alt="层叠的书架与档案柜，对应《当alpha被同类标记后》档案室场景" loading="lazy">
+        <div class="body">
+          <span class="tag">标记 · 悬疑</span>
+          <h3>越界之夜与档案缺口</h3>
+          <p>从标记发生的当夜开始追索，档案里恰好缺失的那一页成为全篇最大的悬念。</p>
+        </div>
+      </article>
+      <article class="result" data-tag="成长" data-key="成长 克制 自我 让步">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="晨雾中的山间盘路，象征《当alpha被同类标记后》主角自我调适的过程" loading="lazy">
+        <div class="body">
+          <span class="tag">成长</span>
+          <h3>克制者的让步</h3>
+          <p>一个习惯掌控一切的人，如何学习承认自己的情绪并不总听指挥。</p>
+        </div>
+      </article>
+      <article class="result" data-tag="群像 悬疑" data-key="群像 会议 立场 复核">
+        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=700&q=70" alt="空荡的会议长桌与顶灯，对应《当alpha被同类标记后》复核会议章节" loading="lazy">
+        <div class="body">
+          <span class="tag">群像 · 悬疑</span>
+          <h3>复核会议上的七种立场</h3>
+          <p>七位配角，七种说法。没有纯粹的反派，只有各自的处境。</p>
+        </div>
+      </article>
+      <article class="result" data-tag="标记" data-key="标记 同类 契约 期限">
+        <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=700&q=70" alt="桌面上的钢笔与纸张，表现《当alpha被同类标记后》中的契约谈判细节" loading="lazy">
+        <div class="body">
+          <span class="tag">标记</span>
+          <h3>契约的三十七天</h3>
+          <p>一份写明期限的处置协议，从签字那天起就开始不断被改写。</p>
+        </div>
+      </article>
+      <article class="result" data-tag="成长 群像" data-key="成长 群像 日常 邻居 同事">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="城市街区的日常行人，呼应《当alpha被同类标记后》中的生活化支线" loading="lazy">
+        <div class="body">
+          <span class="tag">成长 · 群像</span>
+          <h3>气味之外的生活</h3>
+          <p>支线章节，写主角在便利店、地铁和楼道里遇到的那些普通人。</p>
+        </div>
+      </article>
+      <article class="result" data-tag="悬疑" data-key="悬疑 匿名信 线索 反转">
+        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=70" alt="雨夜窗边的剪影，对应《当alpha被同类标记后》匿名信线索段落" loading="lazy">
+        <div class="body">
+          <span class="tag">悬疑</span>
+          <h3>匿名信的三种笔迹</h3>
+          <p>同一封信，被三位不同的人指认成不同来源，真相藏在细节里。</p>
+        </div>
+      </article>
+      <div class="empty" id="emptyState" hidden>没有找到匹配的作品，试试“标记”“悬疑”或“成长”等关键词。</div>
+    </div>
+  </section>
+
+  <section class="section inter" id="interact" aria-labelledby="interactTitle">
+    <div class="section-head">
+      <span class="kicker">INTERACT</span>
+      <h2 id="interactTitle">读者互动：点赞、收藏与留言</h2>
+      <p>你的每一次点赞与收藏都会被记录在本地，方便下次回来继续阅读。也欢迎留下你的看法，与其他读者一起讨论《当alpha被同类标记后》中那些说不清的情绪。</p>
+    </div>
+    <div class="inter-grid">
+      <div class="panel">
+        <h3>你正在读这一篇</h3>
+        <p>《越界之夜与档案缺口》——从标记发生的当夜开始追索，档案里恰好缺失的那一页成为全篇最大的悬念。</p>
+        <div class="btn-row">
+          <button class="mini" id="likeBtn" aria-pressed="false">👍 点赞 <span id="likeCount">126</span></button>
+          <button class="mini" id="favBtn" aria-pressed="false">☆ 收藏</button>
+          <button class="mini" id="copyBtn">🔗 复制链接</button>
+          <button class="mini" id="shareBtn">↗ 分享</button>
+        </div>
+        <p style="font-size:.85rem;color:#7a8399;margin:0">点赞与收藏状态会在刷新后保留，分享将生成本页链接提示。</p>
+      </div>
+      <div class="panel">
+        <h3>最新读者留言</h3>
+        <div class="comment"><b>林间晚风：</b>标记之后那种“房间需要通风”的比喻太准了，读的时候有点喘不过气。</div>
+        <div class="comment"><b>纸页边角：</b>喜欢主角在谈判里一直保持礼貌但明显在咬牙的样子，细节很真实。</div>
+        <div class="comment"><b>路过的读者：</b>复核会议那一节把群像写出了层次，每个人都不是工具人。</div>
+        <div class="comment"><b>夜航：</b>当alpha被同类标记后这个设定本身就够让人想看下去了。</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section faq" id="faq" aria-labelledby="faqTitle">
+    <div class="section-head">
+      <span class="kicker">FAQ</span>
+      <h2 id="faqTitle">常见问答</h2>
+      <p>关于站内阅读、设定理解与互动功能的一些说明。</p>
+    </div>
+    <details open>
+      <summary>《当alpha被同类标记后》适合什么样的读者？</summary>
+      <p>适合喜欢细腻心理描写、强设定世界观与慢节奏张力叙事的读者。全篇没有密集的外部冲突，更多笔墨放在人物的克制、试探和微小让步上。</p>
+    </details>
+    <details>
+      <summary>站内作品是连载还是完结？</summary>
+      <p>目前以连载为主，部分设定解析与支线章节已完结。连载章节会持续更新，更新信息会显示在页面顶部的提示条中。</p>
+    </details>
+    <details>
+      <summary>为什么强调“同类标记”这个设定？</summary>
+      <p>在常见设定中，标记通常具有明确的上下关系。而在《当alpha被同类标记后》里，同类之间的标记打破了这种默认秩序，双方都需要重新面对彼此的身份定位，这也是整部作品的核心命题。</p>
+    </details>
+    <details>
+      <summary>点赞、收藏和标签筛选可以离线使用吗？</summary>
+      <p>标签筛选与搜索在本地即可完成，不依赖网络；点赞与收藏状态保存在浏览器本地存储中，换设备后不会同步。</p>
+    </details>
+    <details>
+      <summary>如何参与讨论与投稿？</summary>
+      <p>读者可以在“读者互动”区域浏览最新留言，也可以通过页面底部的联系方式来信。投稿请附上作品标题与核心设定说明，编辑会在三个工作日内回复。</p>
+    </details>
+  </section>
+
+</main>
+
+<footer class="footer" id="footer">
+  <div class="footer-inner">
+    <div>
+      <h4>当alpha被同类标记后</h4>
+      <p style="max-width:32em;font-size:.9rem">专注《当alpha被同类标记后》相关设定解析、章节连载与读者互动的创作阅读站。所有内容均为原创虚构，供阅读交流使用。</p>
+    </div>
+    <div>
+      <h4>站内导航</h4>
+      <a href="#story">故事梗概</a>
+      <a href="#world">世界观设定</a>
+      <a href="#entries">章节条目</a>
+      <a href="#works">作品筛选</a>
+      <a href="#interact">读者互动</a>
+    </div>
+    <div>
+      <h4>联系方式</h4>
+      <a href="mailto:hello@example.com">hello@example.com</a>
+      <a href="#faq">常见问题</a>
+      <a href="#top">返回顶部</a>
+      <p style="font-size:.85rem;margin-top:.6rem">更新日期：2026 年 12 月 3 日</p>
+    </div>
+  </div>
+  <div class="copy">© 2026 当alpha被同类标记后 创作阅读站　本页内容为虚构叙事设定，人物与事件均为创作需要。</div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">分享本页</h3>
+    <p style="color:#4c5568;font-size:.93rem">已为你准备好页面地址，可直接复制发送给同样喜欢这部作品的朋友。</p>
+    <p style="font-size:.85rem;color:#7a8399;word-break:break-all" id="shareLink"></p>
+    <button class="btn btn-primary" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navAs = document.querySelectorAll('.nav-links a');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140, current = '';
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s.id; });
+    navAs.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+    document.getElementById('toTop').classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var results = document.getElementById('results');
+  var cards = Array.prototype.slice.call(results.querySelectorAll('.result'));
+  var emptyState = document.getElementById('emptyState');
+  var filterNote = document.getElementById('filterNote');
+  var searchInput = document.getElementById('searchInput');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var key = (card.getAttribute('data-key') || '') + ' ' + card.textContent.toLowerCase();
+      var tagOk = (currentTag === '全部') || tag.indexOf(currentTag) > -1;
+      var kwOk = !kw || key.toLowerCase().indexOf(kw) > -1;
+      var display = tagOk && kwOk;
+      card.style.display = display ? '' : 'none';
+      if(display) shown++;
+    });
+    emptyState.hidden = shown !== 0;
+    filterNote.textContent = '共 ' + cards.length + ' 篇作品，当前显示 ' + shown + ' 篇' + (currentTag !== '全部' ? '（标签：' + currentTag + '）' : '') + (kw ? '（关键词：' + searchInput.value.trim() + '）' : '') + '。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim().length > 0) applyFilter();
+    else applyFilter();
+  });
+
+  document.getElementById('searchForm').addEventListener('submit', function(){
+    applyFilter();
+    var visible = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+    showToast(visible ? '找到 ' + visible + ' 篇相关作品' : '没有匹配的作品，换个关键词试试');
+  });
+
+  /* 点赞（本地存储） */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var baseLikes = 126;
+  var liked = localStorage.getItem('alpha_liked') === '1';
+  function renderLike(){
+    if(liked){
+      likeBtn.classList.add('liked');
+      likeBtn.setAttribute('aria-pressed','true');
+      likeCount.textContent = baseLikes + 1;
+    }else{
+      likeBtn.classList.remove('liked');
+      likeBtn.setAttribute('aria-pressed','false');
+      likeCount.textContent = baseLikes;
+    }
+  }
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    localStorage.setItem('alpha_liked', liked ? '1' : '0');
+    renderLike();
+    showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+  });
+  renderLike();
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = localStorage.getItem('alpha_faved') === '1';
+  function renderFav(){
+    favBtn.classList.toggle('faved', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.innerHTML = faved ? '★ 已收藏' : '☆ 收藏';
+  }
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    localStorage.setItem('alpha_faved', faved ? '1' : '0');
+    renderFav();
+    showToast(faved ? '已加入收藏夹' : '已取消收藏');
+  });
+  renderFav();
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); })
+        .catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享弹窗 */
+  var modal = document.getElementById('modal');
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    document.getElementById('shareLink').textContent = window.location.href;
+    modal.classList.add('open');
+    document.getElementById('modalClose').focus();
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modal.classList.remove('open');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) modal.classList.remove('open');
+  });
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "当alpha被同类标记后",
+  "url": "https://example.com/alpha-marked",
+  "description": "当alpha被同类标记后，走进ABO同人创作与即时互动阅读站：最新章节、角色设定解析、读者互动与收藏推荐。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "当alpha被同类标记后 创作阅读站"
+  }
+}
+</script>
+</body>
+</html>
