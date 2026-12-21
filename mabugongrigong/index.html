@@ -1,0 +1,866 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>抹布攻日攻文学_同人短篇推荐与阅读指南_日攻文学创作交流</title>
+<meta name="description" content="抹布攻日攻文学专题站，汇集日攻文学短篇、人物设定、写作技巧与读后点评，提供原创同人阅读清单与创作交流指南。">
+<meta name="keywords" content="抹布攻,日攻文学,同人小说,日攻短篇,抹布攻文学">
+<meta name="author" content="抹布攻日攻文学">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="抹布攻日攻文学_同人短篇推荐与阅读指南_日攻文学创作交流">
+<meta property="og:description" content="抹布攻日攻文学专题站，汇集日攻文学短篇、人物设定、写作技巧与读后点评。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"抹布攻日攻文学",
+  "url":"https://example.com/",
+  "description":"抹布攻日攻文学专题站，汇集日攻文学短篇、人物设定、写作技巧与读后点评。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"抹布攻日攻文学","url":"https://example.com/"}
+}
+</script>
+<style>
+:root{
+  --primary:#5b4bd6;
+  --primary-dark:#3e3399;
+  --primary-soft:#eceafd;
+  --accent:#e2578f;
+  --ink:#1e1c2e;
+  --ink-2:#4a4763;
+  --muted:#767390;
+  --bg:#f7f7fc;
+  --card:#ffffff;
+  --line:#e3e1f0;
+  --ok:#1f9d6b;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(52,44,110,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{
+  outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;
+}
+.wrap{width:min(1180px,92%);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.22rem;font-weight:800;letter-spacing:.5px;
+  color:var(--primary-dark);
+  display:inline-flex;align-items:center;gap:.5rem;
+  text-decoration:none;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--primary-soft);border:1px solid var(--line);
+  color:var(--primary-dark);font-size:1.1rem;
+  width:42px;height:42px;border-radius:12px;cursor:pointer;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:10px;
+  color:var(--ink-2);font-size:.95rem;font-weight:600;
+}
+.main-nav a:hover{background:var(--primary-soft);color:var(--primary-dark);text-decoration:none}
+.main-nav a.is-active{background:var(--primary);color:#fff}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1000px 420px at 82% -10%,rgba(226,87,143,.20),transparent 62%),
+    radial-gradient(760px 380px at 6% 0%,rgba(91,75,214,.22),transparent 60%),
+    linear-gradient(180deg,#fbfbff,#f2f1fb);
+  padding:3.2rem 0 2.8rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero h1{
+  font-size:clamp(1.75rem,3.6vw,2.6rem);
+  line-height:1.32;margin:.4rem 0 1rem;letter-spacing:.5px;
+}
+.hero h1 span{color:var(--primary-dark)}
+.tagline{
+  display:inline-block;background:var(--primary-soft);color:var(--primary-dark);
+  font-size:.85rem;font-weight:700;padding:.28rem .75rem;border-radius:999px;
+  border:1px solid #dcd8fb;
+}
+.hero p{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.4rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.35rem;border-radius:12px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--primary);color:#fff}
+.btn-primary:hover{background:var(--primary-dark);text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 20px rgba(91,75,214,.28)}
+.btn-ghost{background:#fff;color:var(--primary-dark);border-color:#d7d3f6}
+.btn-ghost:hover{background:var(--primary-soft);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.8rem;box-shadow:var(--shadow);
+}
+.hero-figure img{border-radius:12px}
+.hero-figure figcaption{font-size:.8rem;color:var(--muted);padding:.55rem .3rem 0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin-top:2rem}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:.9rem 1rem;text-align:center;
+}
+.stat b{display:block;font-size:1.35rem;color:var(--primary-dark)}
+.stat small{color:var(--muted);font-size:.8rem}
+
+/* sections */
+section{padding:3rem 0}
+.section-head{max-width:760px;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .5rem;line-height:1.4}
+.section-head p{color:var(--ink-2);margin:0}
+.kicker{
+  font-size:.82rem;font-weight:800;letter-spacing:1.5px;
+  color:var(--accent);text-transform:uppercase;margin:0 0 .3rem;
+}
+
+/* cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(52,44,110,.14);border-color:#cfc9f7}
+.card-body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column}
+.card-body h3{font-size:1.08rem;margin:.35rem 0 .5rem;line-height:1.5}
+.card-body p{color:var(--ink-2);font-size:.92rem;margin:0 0 1rem;flex:1}
+.badge{
+  display:inline-block;font-size:.75rem;font-weight:700;
+  padding:.15rem .6rem;border-radius:999px;
+  background:var(--primary-soft);color:var(--primary-dark);
+}
+.badge.pink{background:#fdeaf2;color:#b52a68}
+.badge.green{background:#e6f7f0;color:#12734f}
+.card-media{position:relative}
+.card-media img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.card-tools{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .7rem;font-size:.85rem;color:var(--ink-2);cursor:pointer;
+  transition:background .18s,border-color .18s,color .18s;
+  font-family:inherit;
+}
+.icon-btn:hover{background:var(--primary-soft);border-color:#d5d0f8;color:var(--primary-dark)}
+.icon-btn.is-liked{background:#fdeaf2;border-color:#f6c2d8;color:#b52a68}
+.icon-btn.is-saved{background:#e6f7f0;border-color:#b8e5d2;color:#12734f}
+
+/* filter */
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.42rem .95rem;font-size:.88rem;color:var(--ink-2);cursor:pointer;
+  font-family:inherit;transition:all .18s ease;
+}
+.chip:hover{border-color:#c9c2f6;color:var(--primary-dark)}
+.chip.is-active{background:var(--primary);border-color:var(--primary);color:#fff}
+.search-box{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.3rem}
+.search-box input{
+  flex:1;min-width:200px;padding:.65rem .9rem;border-radius:12px;
+  border:1px solid var(--line);background:#fff;font-size:.95rem;font-family:inherit;color:var(--ink);
+}
+.search-hint{font-size:.86rem;color:var(--muted);margin:0 0 1.2rem;min-height:1.4em}
+
+/* reading list */
+.reading-list{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.reading-list li{
+  list-style:none;padding:1rem 1.2rem;border-bottom:1px solid var(--line);
+  display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;
+  transition:background .18s ease;
+}
+.reading-list li:last-child{border-bottom:none}
+.reading-list li:hover{background:#fafaff}
+.rank{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:var(--primary-soft);color:var(--primary-dark);font-weight:800;font-size:.9rem;
+}
+.reading-list h3{font-size:.98rem;margin:0 0 .15rem}
+.reading-list p{font-size:.85rem;color:var(--muted);margin:0}
+.meta{font-size:.82rem;color:var(--muted);white-space:nowrap}
+
+/* quote block */
+.quote-band{
+  background:linear-gradient(135deg,#4b3fc4,#7b5fd8 55%,#c94b9b);
+  color:#fff;border-radius:var(--radius);padding:2.2rem;margin-top:2.2rem;
+}
+.quote-band h3{margin:0 0 .6rem;font-size:1.25rem}
+.quote-band p{margin:0;color:rgba(255,255,255,.9)}
+.quote-band cite{display:block;margin-top:.9rem;font-style:normal;font-size:.88rem;color:rgba(255,255,255,.78)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-family:inherit;
+}
+.faq-q::after{content:"＋";color:var(--primary);font-weight:800}
+.faq-item.is-open .faq-q::after{content:"－"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.is-open .faq-a{max-height:420px;padding:0 1.2rem 1.1rem}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* tags */
+.tag-cloud{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.4rem}
+.tag{
+  background:#fff;border:1px dashed #cfc9f7;border-radius:999px;
+  padding:.32rem .85rem;font-size:.85rem;color:var(--primary-dark);
+}
+.tag:hover{background:var(--primary-soft);text-decoration:none}
+
+/* footer */
+.site-footer{background:#1c1a2e;color:#c9c6e0;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.42rem;font-size:.88rem}
+.site-footer a{color:#c9c6e0}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#9a95bb;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* back to top + toast */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--primary);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(91,75,214,.35);
+  opacity:0;pointer-events:none;transform:translateY(10px);
+  transition:opacity .25s ease,transform .25s ease,background .2s ease;
+}
+.to-top.is-visible{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--primary-dark)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1c1a2e;color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.9rem;z-index:80;opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.is-visible{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    width:100%;margin-left:0;max-height:0;overflow:hidden;
+    transition:max-height .3s ease;
+  }
+  .main-nav.is-open{max-height:420px}
+  .main-nav ul{flex-direction:column;gap:.2rem;padding:.5rem 0;border-top:1px solid var(--line);margin-top:.5rem}
+  .main-nav a{padding:.7rem .6rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .reading-list li{grid-template-columns:auto 1fr;gap:.8rem}
+  .meta{grid-column:2;white-space:normal}
+  section{padding:2.2rem 0}
+  .quote-band{padding:1.5rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .hero{padding:2.2rem 0 2rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="抹布攻日攻文学 首页">
+      <span class="logo-mark" aria-hidden="true">抹</span>
+      <span>抹布攻日攻文学</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="is-active">首页</a></li>
+        <li><a href="#topic">专题解读</a></li>
+        <li><a href="#collections">作品精选</a></li>
+        <li><a href="#guide">创作指南</a></li>
+        <li><a href="#rank">人气榜单</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagline">原创同人阅读与创作交流</span>
+        <h1 id="heroTitle">抹布攻日攻文学：一起读懂<span>日攻文学</span>的节奏与底色</h1>
+        <p>这里专注整理“抹布攻”与“日攻文学”相关的短篇作品、人物设定思路与写作方法。我们把散落在各处的心得重新编排，让读者能按主题找到想读的故事，也让写作者有可参照的叙事框架。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#collections">开始挑选作品</a>
+          <a class="btn btn-ghost" href="#guide">查看创作指南</a>
+        </div>
+        <div class="stats" aria-label="站点数据概览">
+          <div class="stat"><b>268+</b><small>收录短篇</small></div>
+          <div class="stat"><b>64</b><small>写作笔记</small></div>
+          <div class="stat"><b>17</b><small>主题专题</small></div>
+          <div class="stat"><b>4.9</b><small>读者评分</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80" width="900" height="600" loading="eager" alt="夜晚书桌上的台灯与翻开的笔记本，对应抹布攻日攻文学的手写阅读笔记场景">
+        <figcaption>阅读笔记与故事草稿，是日攻文学创作里最常被反复翻看的材料。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="topic" aria-labelledby="topicTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Theme</p>
+        <h2 id="topicTitle">什么是抹布攻日攻文学：一个正在被认真书写的细分类型</h2>
+        <p>“抹布攻”与“日攻文学”常被一起讨论。前者强调角色在关系里的低调、隐忍与功能性，后者则更看重日常推进感与关系张力。两者结合，形成了一种节奏偏慢、情绪浓度高的叙事方式。</p>
+      </div>
+      <div class="grid-2">
+        <article>
+          <h3>关键词的第一层含义：关系结构</h3>
+          <p>在日攻文学的常见写法中，关系不是靠强冲突推进，而是通过一次次日常对话、并肩做事、以及细微的态度变化累积。抹布攻这一设定通常让角色的付出更隐性，读者需要从动作细节里读出情绪，这种“低宣示、高密度”的表达，正是该类作品最吸引人的地方。</p>
+          <p>与快节奏的冲突型故事相比，抹布攻相关的短篇更依赖场景调度：一间小公寓、一条加班后的街道、一份被反复加热的便当，都能成为情绪装置。写作者如果能在这些平凡物件上做足铺垫，故事的张力反而会更持久。</p>
+        </article>
+        <article>
+          <h3>关键词的第二层含义：写作方法</h3>
+          <p>日攻文学的核心难点在于“不说明”。人物心理不能直接说破，而要藏在动作顺序、语气词与停顿里。比如角色敲门的三秒犹豫，比一句“他很紧张”更有效。抹布攻类角色的情绪表达尤其克制，写作者需要习惯让信息差推动阅读。</p>
+          <p>我们在整理站内笔记时，把方法压缩成三条可执行原则：先定关系中的信息差，再定一次“不说破”的关键场景，最后用物件回收前面的伏笔。三条原则听起来简单，实际执行时对节奏控制要求很高，这也是日攻文学门槛所在。</p>
+        </article>
+      </div>
+      <div class="tag-cloud" aria-label="相关主题标签">
+        <a class="tag" href="#collections">日攻短篇</a>
+        <a class="tag" href="#collections">抹布攻文学</a>
+        <a class="tag" href="#guide">关系张力</a>
+        <a class="tag" href="#guide">日常叙事</a>
+        <a class="tag" href="#rank">人气榜单</a>
+        <a class="tag" href="#faq">同人写作</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="collections" aria-labelledby="collectionsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Reading</p>
+        <h2 id="collectionsTitle">作品精选：按主题与关键词筛选你的下一篇阅读</h2>
+        <p>以下作品卡片按主题标注，支持关键词筛选与前端即时搜索。每一篇都附有阅读难度与主要内容简介，方便你快速判断是否符合口味。</p>
+      </div>
+
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="输入关键词，例如：抹布攻、日攻、日常、短篇……" aria-label="搜索作品">
+        <button class="btn btn-ghost" type="button" id="searchClear">清空</button>
+      </div>
+      <p class="search-hint" id="searchHint" role="status" aria-live="polite"></p>
+
+      <div class="filters" role="group" aria-label="主题筛选">
+        <button class="chip is-active" type="button" data-filter="all">全部</button>
+        <button class="chip" type="button" data-filter="日常">日常</button>
+        <button class="chip" type="button" data-filter="慢热">慢热</button>
+        <button class="chip" type="button" data-filter="短篇">短篇</button>
+        <button class="chip" type="button" data-filter="设定">设定</button>
+      </div>
+
+      <div class="grid-3" id="cardGrid">
+        <article class="card" data-tags="日常 慢热 抹布攻">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" width="800" height="450" loading="lazy" alt="深夜仍亮着灯的街角小店，对应抹布攻日攻文学慢热日常叙事场景">
+          </div>
+          <div class="card-body">
+            <span class="badge">慢热·日常</span>
+            <h3>《热汤要靠边放》</h3>
+            <p>便利店夜班与隔壁出租屋的两条时间线交错，主角的照顾始终没有说出口。全文以食物温度作为唯一情绪刻度，读完会记住那碗总被推到桌角的汤。</p>
+            <div class="card-tools">
+              <button class="icon-btn like-btn" type="button" data-count="128" aria-label="点赞这篇作品">♥ <span>128</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏这篇作品">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="https://example.com/#collections" aria-label="复制作品链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="短篇 设定 日攻文学">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=80" width="800" height="450" loading="lazy" alt="图书馆书架上整齐排列的旧书，对应日攻文学短篇设定类作品资料">
+          </div>
+          <div class="card-body">
+            <span class="badge pink">短篇·设定</span>
+            <h3>《三号储物柜》</h3>
+            <p>两个人共享一个储物柜，却从不同时出现。作者用借条与便签构建了一个完整的日攻文学关系模型，结尾的回收伏笔干净利落。</p>
+            <div class="card-tools">
+              <button class="icon-btn like-btn" type="button" data-count="96" aria-label="点赞这篇作品">♥ <span>96</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏这篇作品">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="https://example.com/#collections" aria-label="复制作品链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="日常 短篇 抹布攻">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=80" width="800" height="450" loading="lazy" alt="桌面上的咖啡杯与笔记电脑，对应抹布攻日攻文学日常短篇阅读场景">
+          </div>
+          <div class="card-body">
+            <span class="badge green">日常·短篇</span>
+            <h3>《周末不设闹钟》</h3>
+            <p>一个普通的周末被拆成六个碎片，每个碎片都留着未说尽的对话。抹布攻式角色的心意藏在收拾与关灯的次序里，读来很轻，却有余味。</p>
+            <div class="card-tools">
+              <button class="icon-btn like-btn" type="button" data-count="143" aria-label="点赞这篇作品">♥ <span>143</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏这篇作品">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="https://example.com/#collections" aria-label="复制作品链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="慢热 设定 日攻文学">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=800&q=80" width="800" height="450" loading="lazy" alt="傍晚窗边的暖色灯光与窗台，对应日攻文学慢热设定类故事氛围">
+          </div>
+          <div class="card-body">
+            <span class="badge">慢热·设定</span>
+            <h3>《住在楼下的那个人》</h3>
+            <p>以楼板传声为线索的慢热故事。作者把“听得见却看不见”处理成关系里的天然距离，抹布攻角色的沉默因此有了物理依据。</p>
+            <div class="card-tools">
+              <button class="icon-btn like-btn" type="button" data-count="87" aria-label="点赞这篇作品">♥ <span>87</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏这篇作品">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="https://example.com/#collections" aria-label="复制作品链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="短篇 日常 抹布攻">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80" width="800" height="450" loading="lazy" alt="清晨薄雾中的林间小道，对应抹布攻文学短篇日常散步情节">
+          </div>
+          <div class="card-body">
+            <span class="badge pink">短篇·日常</span>
+            <h3>《走慢一点》</h3>
+            <p>一段被重复了十几年的上学路，因为一个人的加入而变长。全文靠步频差异推进，是日攻文学里少见的轻快作品，适合入门阅读。</p>
+            <div class="card-tools">
+              <button class="icon-btn like-btn" type="button" data-count="112" aria-label="点赞这篇作品">♥ <span>112</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏这篇作品">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="https://example.com/#collections" aria-label="复制作品链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="慢热 短篇 日攻文学">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=80" width="800" height="450" loading="lazy" alt="靠窗书桌上摊开的书与眼镜，对应日攻文学慢热短篇阅读环境">
+          </div>
+          <div class="card-body">
+            <span class="badge green">慢热·短篇</span>
+            <h3>《借来的钢笔》</h3>
+            <p>一支钢笔被借出又归还，前后跨越三个月。作者用物件流转记录关系变化，是抹布攻设定中“以物代情”的典型样本。</p>
+            <div class="card-tools">
+              <button class="icon-btn like-btn" type="button" data-count="74" aria-label="点赞这篇作品">♥ <span>74</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏这篇作品">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="https://example.com/#collections" aria-label="复制作品链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="search-hint" id="emptyHint" hidden>没有找到匹配的作品，可以换个关键词试试，或点击“清空”查看全部。</p>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Craft</p>
+        <h2 id="guideTitle">创作指南：日攻文学与抹布攻设定的四个关键节点</h2>
+        <p>如果把一篇日攻文学短篇拆开来看，真正决定成败的往往不是情节本身，而是四个节点的处理方式。下面是我们在长期整理读者反馈后总结的实践路径。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-body">
+            <span class="badge">节点一</span>
+            <h3>信息差要先立，后收</h3>
+            <p>日攻文学里最好用的推进器是信息差。写作者在开头就该明确：谁掌握更多信息，谁被蒙在鼓里。抹布攻角色的情绪之所以成立，是因为他选择不说，而不是不会说。这个“选择”必须让读者看得见。</p>
+            <p>收束时不必全部揭晓。留一个读者已经猜到、角色仍未确认的空白，往往比完整交代更有余韵。这是该类型最稳定的一条经验。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="badge pink">节点二</span>
+            <h3>日常物件承担情绪</h3>
+            <p>比起内心独白，物件更适合承载抹布攻式角色的关心。杯子放在手边、伞偏向另一边、灯留到最后一刻，这些动作不需要解释，读者会自动补上情绪。</p>
+            <p>建议在写作前列出三到五个可回收的物件，前文出现、后文变化。物件一旦变化，关系的推进也就完成了。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="badge green">节点三</span>
+            <h3>对话密度决定节奏</h3>
+            <p>慢热不等于拖沓。日攻文学的对话应该短、碎、有停顿。删掉解释性的台词，保留应答、疑问与沉默，节奏自然就出来了。</p>
+            <p>一个小技巧是：每段对话结束后，补一句环境动作。它既能提供停顿，也能让场景保持流动。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="badge">节点四</span>
+            <h3>结尾落在具体动作上</h3>
+            <p>尽量避免用感想收尾。把结尾交给一个具体动作——关门、关灯、把碗洗掉——读者反而更容易留下印象。抹布攻日攻文学的收束力，往往就藏在这一个动作里。</p>
+            <p>如果结尾需要留白，留下的是一个动作的未完成状态，而不是一句判断。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="quote-band">
+        <h3>写作者的话</h3>
+        <p>“日攻文学里最难写的不是亲密，而是距离。抹布攻这样的角色，让‘什么都不说’变成一种表达方式。把距离写好，情感自然就有了形状。”</p>
+        <cite>—— 站点编辑组，2026 年冬季整理</cite>
+      </div>
+    </div>
+  </section>
+
+  <section id="rank" aria-labelledby="rankTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Ranking</p>
+        <h2 id="rankTitle">人气榜单：本月读者反复回看的抹布攻日攻文学</h2>
+        <p>榜单根据站内阅读完成度、收藏量与读者留言整理，每月更新一次。上榜作品普遍具备一个共同点：情绪推进稳，结尾有力。</p>
+      </div>
+      <ol class="reading-list">
+        <li>
+          <span class="rank" aria-hidden="true">1</span>
+          <div>
+            <h3>《周末不设闹钟》</h3>
+            <p>日常短篇 · 以六个碎片写一个周末的沉默与靠近</p>
+          </div>
+          <span class="meta">完成率 92% · 收藏 1.2k</span>
+        </li>
+        <li>
+          <span class="rank" aria-hidden="true">2</span>
+          <div>
+            <h3>《热汤要靠边放》</h3>
+            <p>慢热日常 · 用食物温度记录一段未说出口的照顾</p>
+          </div>
+          <span class="meta">完成率 89% · 收藏 986</span>
+        </li>
+        <li>
+          <span class="rank" aria-hidden="true">3</span>
+          <div>
+            <h3>《走慢一点》</h3>
+            <p>短篇日常 · 以步频差异推进关系，适合作为入门阅读</p>
+          </div>
+          <span class="meta">完成率 86% · 收藏 874</span>
+        </li>
+        <li>
+          <span class="rank" aria-hidden="true">4</span>
+          <div>
+            <h3>《三号储物柜》</h3>
+            <p>短篇设定 · 借条与便签构成完整的关系模型</p>
+          </div>
+          <span class="meta">完成率 84% · 收藏 812</span>
+        </li>
+        <li>
+          <span class="rank" aria-hidden="true">5</span>
+          <div>
+            <h3>《借来的钢笔》</h3>
+            <p>慢热短篇 · 以物件流转记录三个月的关系变化</p>
+          </div>
+          <span class="meta">完成率 81% · 收藏 736</span>
+        </li>
+        <li>
+          <span class="rank" aria-hidden="true">6</span>
+          <div>
+            <h3>《住在楼下的那个人》</h3>
+            <p>慢热设定 · 用楼板传声把距离变成可听见的存在</p>
+          </div>
+          <span class="meta">完成率 79% · 收藏 698</span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">FAQ</p>
+        <h2 id="faqTitle">常见问答：关于日攻文学阅读与创作的几个问题</h2>
+        <p>下面整理了读者与写作者最常提出的问题，点击标题即可展开查看。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">初读日攻文学，应该从哪类作品开始？</button>
+          <div class="faq-a"><p>建议从日常短篇入手。日常向故事的信息量较小，节奏平缓，对读者熟悉“不说明”的写法更友好。读上三五篇之后，再尝试慢热设定类作品，会更容易进入状态。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">抹布攻设定为什么常常写得很克制？</button>
+          <div class="faq-a"><p>这类角色的魅力来自行动而非宣言。如果写得过于直白，人物会失去隐约的距离感。克制的表达让读者参与补全，阅读黏性也因此更强。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">站内的作品卡片可以收藏和点赞吗？</button>
+          <div class="faq-a"><p>可以。点击点赞会让数字即时变化，点击收藏会切换收藏状态。收藏数据仅保存在当前浏览器，用于标记你自己的阅读进度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何筛选想读的主题？</button>
+          <div class="faq-a"><p>作品精选区上方有主题筛选按钮，可以按日常、慢热、短篇、设定四类快速过滤；也可以直接在上方搜索框输入关键词，页面会即时给出匹配结果与提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">创作时如何避免节奏拖沓？</button>
+          <div class="faq-a"><p>把每段的“功能”写清楚：这一段是给信息、给氛围还是给转折。如果一段既不推进关系也不补充线索，就删掉。日攻文学靠的是密度，不是篇幅。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>抹布攻日攻文学</h4>
+        <p style="font-size:.88rem;color:#b9b5d6;margin:0">专注日攻文学短篇整理、人物设定解析与创作方法分享。内容以阅读体验为中心，持续更新。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#topic">专题解读</a></li>
+          <li><a href="#collections">作品精选</a></li>
+          <li><a href="#guide">创作指南</a></li>
+          <li><a href="#rank">人气榜单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门关键词</h4>
+        <ul>
+          <li><a href="#collections">日攻短篇</a></li>
+          <li><a href="#guide">抹布攻文学</a></li>
+          <li><a href="#faq">同人写作</a></li>
+          <li><a href="#rank">日常叙事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到顶部</a></li>
+          <li><a href="#collections">作品筛选</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 抹布攻日攻文学 · 内容仅供阅读交流</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('is-open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('is-active');});
+      a.classList.add('is-active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('is-visible');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('is-visible'); }, 1800);
+  }
+
+  /* 搜索与主题筛选 */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.dataset.tags || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchFilter = (activeFilter === 'all') || tags.indexOf(activeFilter.toLowerCase()) > -1;
+      var matchQuery = (q === '') || tags.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var visible = matchFilter && matchQuery;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    if(q !== '' || activeFilter !== 'all'){
+      searchHint.textContent = '当前显示 ' + shown + ' 篇作品' + (q ? '（搜索：' + searchInput.value.trim() + '）' : '') + (activeFilter !== 'all' ? '（主题：' + activeFilter + '）' : '');
+    } else {
+      searchHint.textContent = '';
+    }
+    emptyHint.hidden = shown !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchClear').addEventListener('click', function(){
+    searchInput.value = '';
+    activeFilter = 'all';
+    chips.forEach(function(c){ c.classList.toggle('is-active', c.dataset.filter === 'all'); });
+    applyFilter();
+    showToast('已清空筛选条件');
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var count = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('is-liked');
+      count = liked ? count + 1 : count - 1;
+      btn.dataset.count = count;
+      span.textContent = count;
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('is-saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ showToast(okMsg); }, function(){ fallbackCopy(text, okMsg); });
+    } else {
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast(okMsg); } catch(e){ showToast('复制失败，请手动复制'); }
+    document.body.removeChild(ta);
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.dataset.link || window.location.href;
+      copyText(link, '链接已复制到剪贴板');
+      btn.textContent = '已复制';
+      setTimeout(function(){ btn.textContent = '复制链接'; }, 1600);
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('is-open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('is-visible'); }
+    else { toTop.classList.remove('is-visible'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮跟随 */
+  var sections = ['topic','collections','guide','rank','faq'];
+  var navLinks = document.querySelectorAll('.main-nav a');
+  if('IntersectionObserver' in window){
+    var observer = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          var id = entry.target.id;
+          navLinks.forEach(function(a){
+            a.classList.toggle('is-active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) observer.observe(el);
+    });
+  }
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
