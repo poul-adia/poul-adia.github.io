@@ -1,0 +1,1058 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>清冷师尊木马np_仙侠互动叙事_清冷师尊木马np设定与赏析</title>
+<meta name="description" content="清冷师尊木马np主题仙侠互动叙事专题，收录清冷师尊木马np人物设定、剧情分支、读者点评与同好交流内容，呈现冷冽仙风与温柔羁绊交织的世界。">
+<meta name="keywords" content="清冷师尊木马np,仙侠互动叙事,清冷师尊,木马np,师徒设定">
+<meta name="author" content="清冷师尊木马np专题组">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/qingleng-shizun-muma-np/">
+<meta property="og:title" content="清冷师尊木马np_仙侠互动叙事专题">
+<meta property="og:description" content="清冷师尊木马np主题仙侠互动叙事专题，人物设定、剧情分支与读者点评。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#182235;
+  --ink-2:#2b3a55;
+  --muted:#5d6b82;
+  --line:#d8e0ec;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --primary:#2f5d8a;
+  --primary-d:#21456a;
+  --accent:#7a5cc4;
+  --accent-l:#efeaff;
+  --gold:#c08a2e;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,34,53,.08);
+  --shadow-h:0 16px 40px rgba(24,34,53,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:clamp(15px,.95rem,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover,a:focus{color:var(--primary-d);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+
+/* 顶栏 */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:clamp(1.05rem,2.4vw,1.5rem);font-weight:800;letter-spacing:.5px;
+  background:linear-gradient(120deg,var(--primary),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  white-space:nowrap;
+}
+.logo-mark{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:2.1rem;height:2.1rem;border-radius:10px;margin-right:.5rem;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  color:#fff;font-size:1rem;font-weight:700;vertical-align:middle;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--primary);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .85rem;font-size:.95rem;cursor:pointer;font-family:inherit;
+}
+.nav-toggle:hover{background:var(--primary-d)}
+.nav{display:flex;gap:.15rem;flex-wrap:wrap;list-style:none;margin:0;padding:0}
+.nav a{
+  display:inline-block;padding:.45rem .8rem;border-radius:9px;
+  color:var(--ink-2);font-weight:600;font-size:.95rem;
+}
+.nav a:hover,.nav a:focus{background:var(--accent-l);color:var(--primary-d);text-decoration:none}
+.nav a[aria-current="true"]{background:var(--primary);color:#fff}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 500px at 15% -10%,rgba(122,92,196,.22),transparent 60%),
+    radial-gradient(900px 420px at 90% 10%,rgba(47,93,138,.28),transparent 62%),
+    linear-gradient(160deg,#1b2a41,#2d3f5e 55%,#3b3358);
+  color:#eef3fb;padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.4rem,6vw,4.2rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(rgba(255,255,255,.16) 1px,transparent 1px);
+  background-size:26px 26px;opacity:.5;
+}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;
+  color:#d9c9ff;border:1px solid rgba(217,201,255,.5);
+  padding:.28rem .75rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.6vw,3.1rem);line-height:1.3;margin:.2rem 0 1rem;
+  letter-spacing:.5px;
+}
+.hero h1 .hl{
+  background:linear-gradient(120deg,#c9b6ff,#8fd0ff);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p{color:#cbd7ea;font-size:clamp(.95rem,1.5vw,1.08rem);margin:0 0 1.4rem;max-width:52ch}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.3rem;border-radius:11px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-family:inherit;font-size:.95rem;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:linear-gradient(120deg,var(--accent),var(--primary));color:#fff;box-shadow:0 8px 22px rgba(122,92,196,.35)}
+.btn-primary:hover,.btn-primary:focus{transform:translateY(-2px);box-shadow:0 12px 28px rgba(122,92,196,.5);color:#fff;text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eef3fb;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.2);color:#fff;text-decoration:none}
+.hero-figure{
+  border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.22);
+  box-shadow:0 22px 50px rgba(0,0,0,.32);
+  transform:rotate(.6deg);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  font-size:.82rem;color:#c3d0e4;padding:.55rem .8rem;background:rgba(255,255,255,.07);
+}
+.stats{
+  position:relative;z-index:1;display:grid;grid-template-columns:repeat(4,1fr);
+  gap:.9rem;margin-top:clamp(1.8rem,4vw,2.8rem);
+}
+.stat{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);
+  border-radius:14px;padding:.9rem 1rem;text-align:center;
+}
+.stat b{display:block;font-size:clamp(1.15rem,2.4vw,1.6rem);color:#fff}
+.stat span{font-size:.82rem;color:#bccadf}
+
+/* 板块通用 */
+section{scroll-margin-top:76px}
+.section{padding:clamp(2.4rem,6vw,4.2rem) 0}
+.section-head{margin-bottom:clamp(1.2rem,3vw,2rem);max-width:70ch}
+.section-head h2{
+  font-size:clamp(1.4rem,3.1vw,2.05rem);margin:0 0 .5rem;line-height:1.35;
+  border-left:5px solid var(--accent);padding-left:.75rem;
+}
+.section-head p{color:var(--muted);margin:0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:clamp(1rem,2.4vw,1.6rem)}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr))}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-h);border-color:#bcd0e8}
+.card h3{margin:.2rem 0 .55rem;font-size:1.08rem;color:var(--ink)}
+.card p{margin:0 0 .8rem;color:var(--muted);font-size:.95rem}
+.tag{
+  display:inline-block;font-size:.76rem;font-weight:700;letter-spacing:.06em;
+  padding:.2rem .6rem;border-radius:999px;background:var(--accent-l);color:var(--accent);
+  margin-bottom:.4rem;
+}
+.thumb{border-radius:12px;overflow:hidden;margin:-.35rem -.35rem 1rem}
+.thumb img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.06)}
+
+/* 人物 */
+.person{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:1.2rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;box-shadow:var(--shadow);transition:box-shadow .22s ease,transform .22s ease;
+}
+.person:hover{transform:translateY(-4px);box-shadow:var(--shadow-h)}
+.person img{border-radius:12px;aspect-ratio:1/1;object-fit:cover;width:100%}
+.person h3{margin:.1rem 0 .4rem;font-size:1.12rem}
+.person .role{font-size:.84rem;color:var(--primary);font-weight:700;letter-spacing:.08em}
+.person p{color:var(--muted);font-size:.94rem;margin:.4rem 0 0}
+.person:nth-child(even){grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+.person:nth-child(even) img{order:2}
+
+/* 搜索筛选 */
+.toolbar{
+  display:flex;gap:.9rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;box-shadow:var(--shadow);
+}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px}
+.search-box input{
+  flex:1;min-width:0;padding:.6rem .85rem;border-radius:10px;border:1px solid var(--line);
+  font-family:inherit;font-size:.95rem;color:var(--ink);background:#fbfdff;
+}
+.search-box input:focus{border-color:var(--primary);outline:none;box-shadow:0 0 0 3px rgba(47,93,138,.18)}
+.search-box button{
+  padding:.6rem 1.1rem;border-radius:10px;border:0;background:var(--primary);color:#fff;
+  font-weight:700;cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{background:var(--primary-d)}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.35rem .85rem;font-size:.86rem;font-weight:600;cursor:pointer;font-family:inherit;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary)}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff}
+.filter-note{font-size:.86rem;color:var(--muted);margin:0 0 1rem}
+.empty{display:none;padding:2rem;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:14px;background:#fff}
+.empty.show{display:block}
+
+/* 故事列表 */
+.story{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;box-shadow:var(--shadow);margin-bottom:1.1rem;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.story:hover{transform:translateY(-3px);box-shadow:var(--shadow-h)}
+.story h3{margin:.1rem 0 .5rem;font-size:1.12rem}
+.story .meta{font-size:.84rem;color:var(--muted);display:flex;gap:.9rem;flex-wrap:wrap;margin-bottom:.6rem}
+.story p{color:var(--muted);margin:0 0 1rem;font-size:.95rem}
+.story-actions{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
+.act{
+  border:1px solid var(--line);background:#fbfdff;color:var(--ink-2);
+  border-radius:999px;padding:.38rem .9rem;font-size:.86rem;font-weight:600;
+  cursor:pointer;font-family:inherit;transition:all .18s ease;display:inline-flex;gap:.35rem;align-items:center;
+}
+.act:hover{border-color:var(--primary);color:var(--primary);background:#fff}
+.act.liked{background:#ffe9f0;border-color:#e6849f;color:#b3355e}
+.act.saved{background:#e9f3ff;border-color:#7aa9d8;color:var(--primary-d)}
+.act:active{transform:scale(.97)}
+
+/* 评论 */
+.comments{border-top:1px dashed var(--line);margin-top:1rem;padding-top:1rem;display:none}
+.comments.open{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.comment{
+  display:flex;gap:.75rem;padding:.65rem 0;border-bottom:1px solid #eef2f8;
+}
+.comment:last-child{border-bottom:0}
+.avatar{
+  flex:0 0 auto;width:2.2rem;height:2.2rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--primary),var(--accent));color:#fff;
+  display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.9rem;
+}
+.comment b{font-size:.9rem;color:var(--ink)}
+.comment span{font-size:.78rem;color:var(--muted);margin-left:.4rem}
+.comment p{margin:.15rem 0 0;font-size:.9rem;color:var(--muted)}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-family:inherit;font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7fafe}
+.faq-q .plus{color:var(--accent);font-weight:700;transition:transform .25s ease;flex:0 0 auto}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem 1rem;color:var(--muted);font-size:.94rem;display:none}
+.faq-item.open .faq-a{display:block;animation:fade .25s ease}
+
+/* 侧栏 */
+.split{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(1.2rem,3vw,2.4rem);align-items:start}
+.aside-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow);margin-bottom:1.1rem}
+.aside-card h3{margin:0 0 .7rem;font-size:1.02rem}
+.timeline{list-style:none;margin:0;padding:0}
+.timeline li{position:relative;padding:0 0 1rem 1.3rem;border-left:2px solid var(--line)}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:-6px;top:.5rem;width:10px;height:10px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 3px var(--accent-l);
+}
+.timeline b{display:block;font-size:.92rem}
+.timeline span{font-size:.84rem;color:var(--muted)}
+
+/* 表单弹窗 */
+.modal{
+  position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;
+  padding:1.2rem;background:rgba(16,24,38,.62);backdrop-filter:blur(3px);
+}
+.modal.show{display:flex;animation:fade .2s ease}
+.modal-box{
+  width:min(520px,100%);background:#fff;border-radius:18px;padding:1.5rem;
+  box-shadow:0 26px 60px rgba(0,0,0,.35);max-height:88vh;overflow:auto;
+}
+.modal-box h3{margin:.2rem 0 .6rem;font-size:1.15rem}
+.modal-box p{color:var(--muted);font-size:.92rem;margin:0 0 1rem}
+.modal-box textarea,.modal-box input[type=text]{
+  width:100%;padding:.7rem .85rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.95rem;color:var(--ink);margin-bottom:.9rem;background:#fbfdff;
+}
+.modal-box textarea:focus,.modal-box input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(47,93,138,.16)}
+.modal-foot{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+.btn-soft{background:#eef2f8;color:var(--ink-2);border-color:var(--line)}
+.btn-soft:hover{background:#e3eaf4;color:var(--ink)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.9rem;font-weight:600;box-shadow:0 14px 32px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:all .28s ease;z-index:120;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 页脚 */
+footer{background:#16203a;color:#c4d0e2;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+footer p{font-size:.9rem;margin:0 0 .6rem;color:#a9bad2}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:.42rem}
+footer a{color:#c4d0e2;font-size:.9rem}
+footer a:hover,footer a:focus{color:#fff}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  font-size:.82rem;color:#8ea1bb;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:90;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;cursor:pointer;
+  background:linear-gradient(135deg,var(--primary),var(--accent));color:#fff;
+  font-size:1.1rem;box-shadow:0 10px 26px rgba(47,93,138,.4);
+  opacity:0;pointer-events:none;transition:all .28s ease;font-family:inherit;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{transform:none;max-width:640px}
+  .split{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    display:none;width:100%;flex-direction:column;gap:.3rem;
+    padding:.6rem 0 .4rem;border-top:1px solid var(--line);margin-top:.4rem;
+  }
+  .nav.open{display:flex;animation:fade .22s ease}
+  .nav a{width:100%}
+  .person,.person:nth-child(even){grid-template-columns:1fr}
+  .person:nth-child(even) img{order:0}
+  .person img{aspect-ratio:16/10}
+  .footer-grid{grid-template-columns:1fr}
+  .toolbar{padding:.8rem}
+  .hero-actions .btn{flex:1 1 100%;text-align:center}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr 1fr}
+  .story{padding:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.01ms !important;transition-duration:.01ms !important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <div class="logo"><span class="logo-mark">清</span>清冷师尊木马np</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 目录</button>
+    <nav aria-label="主导航">
+      <ul class="nav" id="mainNav">
+        <li><a href="#world" data-nav>世界观</a></li>
+        <li><a href="#cast" data-nav>人物志</a></li>
+        <li><a href="#stories" data-nav>剧情库</a></li>
+        <li><a href="#notes" data-nav>深度解读</a></li>
+        <li><a href="#faq" data-nav>常见问答</a></li>
+        <li><a href="#join" data-nav>同好交流</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">仙侠互动叙事专题</span>
+        <h1>清冷师尊木马np：<span class="hl">冷冽仙风</span>与温柔羁绊的<span class="hl">双向叙事</span></h1>
+        <p>在清冷师尊木马np的叙事体系里，高台之上的孤傲并非拒人千里，而是一种被岁月磨出的克制。木马np的结构让每一次选择都带着回响，师徒之间的分寸、宗门规矩与私心温度彼此拉扯，构成可供反复品读的多线故事。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stories">进入剧情库</a>
+          <a class="btn btn-ghost" href="#world">了解世界观</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=70" alt="云雾缭绕的仙山远景，映衬清冷师尊木马np故事中的宗门高台">
+        <figcaption>云海之上，宗门高台；清冷师尊木马np的世界从此处展开。</figcaption>
+      </figure>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>12</b><span>核心支线节点</span></div>
+      <div class="stat"><b>36</b><span>可选抉择分支</span></div>
+      <div class="stat"><b>7</b><span>主要人物档案</span></div>
+      <div class="stat"><b>2026</b><span>版本修订年份</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="world">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>世界观设定：清冷师尊木马np的叙事土壤</h2>
+      <p>一个被雪覆盖的宗门、一套严苛的传承秩序、一份藏在高台之上的沉默关照——这些元素共同支撑起清冷师尊木马np的全部张力。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <span class="tag">地理</span>
+        <h3>北境寒山 · 落星宗</h3>
+        <p>宗门建于三千级玉阶之上，常年积雪，晨课时雾气漫过檐角。清冷师尊木马np中的关键场景多云台、藏书阁与后山石涧，每一处都对应一次抉择。</p>
+      </article>
+      <article class="card">
+        <span class="tag">秩序</span>
+        <h3>师门规矩与分寸感</h3>
+        <p>落星宗的传承讲究"先立规矩，后论情分"。清冷师尊木马np并不回避规矩的压迫感，而是让规矩成为情感的度量衡，越是克制，越显珍贵。</p>
+      </article>
+      <article class="card">
+        <span class="tag">机制</span>
+        <h3>木马np的多线结构</h3>
+        <p>所谓木马np，指多节点并行推动的叙事骨架：同一事件在不同视角下呈现不同含义，读者在分支间往返，才能拼出完整的真相。</p>
+      </article>
+      <article class="card">
+        <span class="tag">意象</span>
+        <h3>雪、剑、灯与旧信</h3>
+        <p>四件反复出现的意象贯穿清冷师尊木马np全篇。雪代表洁净与消融，剑代表责任，灯代表守候，旧信则是被延后多年才被读懂的告白。</p>
+      </article>
+      <article class="card">
+        <span class="tag">时间</span>
+        <h3>十三年一轮的闭关期</h3>
+        <p>师尊每十三年闭关一次，恰好构成清冷师尊木马np的时间容器。弟子在漫长的等待中成长，而闭关者的心境也在无人处发生偏移。</p>
+      </article>
+      <article class="card">
+        <span class="tag">冲突</span>
+        <h3>宗门禁令与私人温度</h3>
+        <p>禁令不许师徒越界，但人心从不按条例生长。清冷师尊木马np的高明之处，在于让两方都有道理，读者的每一次选择都带着代价。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="cast">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>人物志：清冷师尊木马np中的七种声音</h2>
+      <p>人物塑造决定叙事高度。以下档案按清冷师尊木马np的视角整理，涵盖师徒、同门与旁观者三类角色。</p>
+    </div>
+    <div class="grid grid-2">
+      <article class="person">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=70" alt="雪夜山巅的孤影，对应清冷师尊木马np中师尊独守高台的形象">
+        <div>
+          <span class="role">师尊 · 沈砚清</span>
+          <h3>以沉默代替回答的人</h3>
+          <p>剑修，落星宗第七代掌教。话音少，眼神沉，最常做的动作是把弟子递来的茶推到一边再悄悄换热。清冷师尊木马np的读者常说，他的冷是自我约束的结果，不是天性凉薄。</p>
+        </div>
+      </article>
+      <article class="person">
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=600&q=70" alt="晨雾中的山路，对应清冷师尊木马np中弟子独自练剑的场景">
+        <div>
+          <span class="role">弟子 · 温序</span>
+          <h3>把试探藏进玩笑里的人</h3>
+          <p>入门前在人间药铺长大，擅长察言观色。她一遍遍问师尊"为什么不说话"，实则每一次提问都在测试分寸。清冷师尊木马np的分支里，她的成长线最为清晰。</p>
+        </div>
+      </article>
+      <article class="person">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=600&q=70" alt="密林深处的光影，对应清冷师尊木马np里同门师兄的隐秘立场">
+        <div>
+          <span class="role">师兄 · 裴知白</span>
+          <h3>替所有人保守秘密的长兄</h3>
+          <p>宗门执律堂主事，为人圆融，话里总有半句留着不说。他最早察觉高台之上的异常，却选择沉默守护。在清冷师尊木马np中，他是唯一敢在师尊面前说真话的人。</p>
+        </div>
+      </article>
+      <article class="person">
+        <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=600&q=70" alt="湖畔倒影，对应清冷师尊木马np中异见长老的旁观视角">
+        <div>
+          <span class="role">长老 · 商阙</span>
+          <h3>规则的守门人</h3>
+          <p>主持宗规修订四十年，理性到近乎冷硬。他反对一切越界，却也是最早为沈砚清挡下问责的人。清冷师尊木马np的很多转折，靠他的一个转身完成。</p>
+        </div>
+      </article>
+      <article class="person">
+        <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=600&q=70" alt="海面暮色，对应清冷师尊木马np中旧友重逢的段落">
+        <div>
+          <span class="role">旧友 · 傅雨眠</span>
+          <h3>从别处带来的风</h3>
+          <p>散修剑客，性情疏朗，与沈砚清相识于少年。她在清冷师尊木马np中负责打破僵局，一壶酒、一句不合时宜的玩笑，就能让高台上的沉默松动一寸。</p>
+        </div>
+      </article>
+      <article class="person">
+        <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=600&q=70" alt="山谷晨光，对应清冷师尊木马np中的新入门弟子">
+        <div>
+          <span class="role">新人 · 阿棠</span>
+          <h3>把规矩问成故事的少年</h3>
+          <p>入门最晚，问题最多，是整座宗门里唯一敢在晨课时举手提问的人。他的存在让清冷师尊木马np始终保持一点少年气，也让"传承"二字显得具体。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="stories">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>剧情库：清冷师尊木马np的分支与回响</h2>
+      <p>使用下方搜索与标签筛选，快速定位你关心的故事段落。点击"展开讨论"可查看读者点评，点赞与收藏会即时记录状态。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索标题、角色或关键词，例如：闭关、旧信、雪夜" aria-label="搜索剧情条目">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <div class="chips" role="group" aria-label="标签筛选">
+        <button class="chip" data-chip="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-chip="师徒" aria-pressed="false">师徒</button>
+        <button class="chip" data-chip="宗门" aria-pressed="false">宗门</button>
+        <button class="chip" data-chip="抉择" aria-pressed="false">抉择</button>
+        <button class="chip" data-chip="独白" aria-pressed="false">独白</button>
+      </div>
+    </div>
+    <p class="filter-note" id="filterNote">当前展示全部 5 条剧情段落。</p>
+
+    <div id="storyList">
+      <article class="story" data-tags="师徒 独白" data-title="雪夜换茶 沈砚清 温序 师徒">
+        <span class="tag">师徒</span>
+        <h3>雪夜换茶：一杯被悄悄推回来的热茶</h3>
+        <div class="meta"><span>视角：温序</span><span>节点 03</span><span>约 620 字</span></div>
+        <p>入门第三年冬，温序第一次在云台守夜。她端去的茶凉了三次，师尊始终没接。拂晓时她发现杯口换了新茶，还压着一张写坏的对仗句。清冷师尊木马np用这个细节交代了师尊的回应方式——不必说出口，也用不着被看见。</p>
+        <div class="story-actions">
+          <button class="act like" data-count="128">♡ 点赞 <b>128</b></button>
+          <button class="act save">☆ 收藏</button>
+          <button class="act share">↗ 复制链接</button>
+          <button class="act discuss">💬 展开讨论</button>
+        </div>
+        <div class="comments">
+          <div class="comment"><div class="avatar">雪</div><div><b>雪落无声</b><span>2026-11-18</span><p>换茶这段我读了三遍，师尊的克制都在这一个动作里。</p></div></div>
+          <div class="comment"><div class="avatar">序</div><div><b>温序的小刀</b><span>2026-11-21</span><p>清冷师尊木马np最好的一点是不急着给答案，留白本身就是回答。</p></div></div>
+        </div>
+      </article>
+
+      <article class="story" data-tags="宗门 抉择" data-title="闭关十三年 宗门规矩 商阙 长老 抉择">
+        <span class="tag">抉择</span>
+        <h3>闭关十三年：规矩允许，人心不允许</h3>
+        <div class="meta"><span>视角：商阙</span><span>节点 06</span><span>约 780 字</span></div>
+        <p>长老会就师尊闭关一事争执三日。宗规写明掌教闭关期间不得议事，可这一轮闭关恰好撞上外患。商阙最终投了赞成票，代价是独自承担后续问责。清冷师尊木马np在此处让"正确"与"妥当"分道而行。</p>
+        <div class="story-actions">
+          <button class="act like" data-count="86">♡ 点赞 <b>86</b></button>
+          <button class="act save">☆ 收藏</button>
+          <button class="act share">↗ 复制链接</button>
+          <button class="act discuss">💬 展开讨论</button>
+        </div>
+        <div class="comments">
+          <div class="comment"><div class="avatar">阙</div><div><b>执律堂值班</b><span>2026-11-25</span><p>商阙这个角色写活了，守规矩的人未必无情。</p></div></div>
+        </div>
+      </article>
+
+      <article class="story" data-tags="独白 师徒" data-title="旧信 当年未寄出 沈砚清 独白">
+        <span class="tag">独白</span>
+        <h3>旧信：被压了十二年的那一页</h3>
+        <div class="meta"><span>视角：沈砚清</span><span>节点 09</span><span>约 540 字</span></div>
+        <p>整理藏书阁时，温序翻出一封未寄出的信。落款是十二年前，收信人空着。信中写的是剑意与心境的推演，末尾却多了一句不在正文里的余墨。清冷师尊木马np把告白藏进了学术笔记，读来反而更重。</p>
+        <div class="story-actions">
+          <button class="act like" data-count="204">♡ 点赞 <b>204</b></button>
+          <button class="act save">☆ 收藏</button>
+          <button class="act share">↗ 复制链接</button>
+          <button class="act discuss">💬 展开讨论</button>
+        </div>
+        <div class="comments">
+          <div class="comment"><div class="avatar">信</div><div><b>旧信收藏夹</b><span>2026-11-29</span><p>余墨那句让整条支线立起来了。</p></div></div>
+          <div class="comment"><div class="avatar">白</div><div><b>裴知白</b><span>2026-12-01</span><p>建议联动裴知白的执律线一起看，信息量翻倍。</p></div></div>
+        </div>
+      </article>
+
+      <article class="story" data-tags="宗门 师徒" data-title="后山石涧 练剑 阿棠 温序 宗门">
+        <span class="tag">宗门</span>
+        <h3>后山石涧：少年把规矩问成了故事</h3>
+        <div class="meta"><span>视角：阿棠</span><span>节点 11</span><span>约 660 字</span></div>
+        <p>阿棠在石涧里问温序，为什么师尊从不笑。温序想了很久，说因为能笑的事情都太琐碎了。这段对话没有推动情节，却是清冷师尊木马np里最多人引用的一节，它解释了整座宗门的情绪基调。</p>
+        <div class="story-actions">
+          <button class="act like" data-count="53">♡ 点赞 <b>53</b></button>
+          <button class="act save">☆ 收藏</button>
+          <button class="act share">↗ 复制链接</button>
+          <button class="act discuss">💬 展开讨论</button>
+        </div>
+        <div class="comments">
+          <div class="comment"><div class="avatar">棠</div><div><b>石涧边的棠</b><span>2026-11-27</span><p>少年问句一向是这类叙事的金句来源。</p></div></div>
+        </div>
+      </article>
+
+      <article class="story" data-tags="抉择 独白" data-title="傅雨眠来客 酒 重逢 抉择">
+        <span class="tag">抉择</span>
+        <h3>来客：一壶酒撬动的沉默</h3>
+        <div class="meta"><span>视角：傅雨眠</span><span>节点 13</span><span>约 700 字</span></div>
+        <p>傅雨眠登山那日，云台的守夜提前结束。她把酒放在雪地里，说了句"你又不喝，我先替你喝"。清冷师尊木马np借此让外部视角介入内部秩序，高台第一次出现了不属于宗门的时间。</p>
+        <div class="story-actions">
+          <button class="act like" data-count="97">♡ 点赞 <b>97</b></button>
+          <button class="act save">☆ 收藏</button>
+          <button class="act share">↗ 复制链接</button>
+          <button class="act discuss">💬 展开讨论</button>
+        </div>
+        <div class="comments">
+          <div class="comment"><div class="avatar">眠</div><div><b>雨眠不睡</b><span>2026-12-02</span><p>外来的风太重要了，不然整条线会太静。</p></div></div>
+        </div>
+      </article>
+    </div>
+    <div class="empty" id="emptyState">没有找到匹配的剧情段落，试试换一个关键词，或点击"全部"查看所有内容。</div>
+  </div>
+</section>
+
+<section class="section alt" id="notes">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>深度解读：清冷师尊木马np的叙事手法</h2>
+      <p>从结构、节奏与语言三个层面，拆解这套叙事为何耐读、为何反复被讨论。</p>
+    </div>
+    <div class="split">
+      <div>
+        <article class="card" style="margin-bottom:1.1rem">
+          <h3>一、以留白代替情绪书写</h3>
+          <p>清冷师尊木马np最显著的特征，是几乎不直接描写人物情绪。所有的心意都落在动作上：换一杯茶、把伞偏向一侧、合书时停顿半息。读者需要通过这些细微行为自行推断动机，这种参与感让同一段文字人人读出不同答案。</p>
+        </article>
+        <article class="card" style="margin-bottom:1.1rem">
+          <h3>二、多节点并行的结构设计</h3>
+          <p>木马np的骨架把单一时间线拆成若干节点，每个节点只交代一个侧面。师尊的视角看到的是责任，弟子的视角看到的是冷淡，长老的视角看到的是变数。只有把节点读完，才能理解那句被反复提起的"她没问错"。</p>
+        </article>
+        <article class="card" style="margin-bottom:1.1rem">
+          <h3>三、克制的语言与高密度的信息</h3>
+          <p>句子普遍偏短，修饰语少，但对环境与物件的描写极其准确。二月的雪、旧信纸的折痕、剑鞘上的一道浅痕，都是承载信息的容器。清冷师尊木马np的阅读体验因此偏慢，越慢越能读出层次。</p>
+        </article>
+        <article class="card">
+          <h3>四、冷与暖的落差管理</h3>
+          <p>整篇叙事的情绪起伏并不靠冲突升级，而靠"落差"制造：极冷的环境配一点极小的暖意，比如雪地里一块被焐热的石板。清冷师尊木马np让这种落差反复出现，读者于是记住了一次又一次微小的靠近。</p>
+        </article>
+      </div>
+      <aside>
+        <div class="aside-card">
+          <h3>版本更新轨迹</h3>
+          <ul class="timeline">
+            <li><b>2026-10 初版上线</b><span>完成 7 位人物档案与 12 个节点。</span></li>
+            <li><b>2026-11 结构修订</b><span>补充闭关期的并行视角。</span></li>
+            <li><b>2026-11 读者反馈</b><span>新增旧信支线的余墨段落。</span></li>
+            <li><b>2026-12 语言打磨</b><span>统一雪、剑、灯、旧信四组意象。</span></li>
+          </ul>
+        </div>
+        <div class="aside-card">
+          <h3>关键词速览</h3>
+          <p style="margin:0;color:var(--muted);font-size:.93rem">清冷师尊木马np / 落星宗 / 沈砚清 / 温序 / 闭关十三年 / 雪夜换茶 / 后山石涧 / 木马np结构</p>
+        </div>
+        <div class="aside-card">
+          <h3>阅读建议</h3>
+          <p style="margin:0;color:var(--muted);font-size:.93rem">建议按"雪夜换茶 → 闭关十三年 → 旧信 → 后山石涧 → 来客"的顺序阅读清冷师尊木马np，人物关系会更连贯；若时间有限，可先读独白篇感受语言风格。</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>常见问答：关于清冷师尊木马np的读者疑问</h2>
+      <p>点击问题即可展开答案，再次点击收起。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button">清冷师尊木马np中的"np"指的是什么？<span class="plus">+</span></button>
+        <div class="faq-a">在本专题中，np指多节点并行（multi-node parallel）的叙事结构：同一事件由不同角色视角分别呈现，读者需要在节点之间对照阅读，才能获得完整信息。它不是情节上的重复，而是信息分布的刻意设计。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">为什么师尊沈砚清几乎不直接表达情绪？<span class="plus">+</span></button>
+        <div class="faq-a">这是人物设定的核心。沈砚清的身份要求他在任何场合都保持可预期性，因此他把心意转译成动作而非语言。清冷师尊木马np的写法正是依靠这些动作被读者解读，人物的厚度来自解读空间而非台词量。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">几个剧情节点之间是否有固定的阅读顺序？<span class="plus">+</span></button>
+        <div class="faq-a">节点编号给出的是建议顺序，而非强制顺序。独白类节点相对独立，适合随时阅读；抉择类节点与宗门线关联紧密，建议在读过"闭关十三年"之后再展开，效果更好。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">页面里的点赞、收藏状态会被保存吗？<span class="plus">+</span></button>
+        <div class="faq-a">当前版本的状态变化仅在本次浏览中生效，用于呈现交互反馈。若需长期保存，可以在同好交流区留言说明你关注的节点，我们会在后续修订中整理成推荐清单。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">如何向专题投稿或提交自己的清冷师尊木马np解读？<span class="plus">+</span></button>
+        <div class="faq-a">页面底部与"同好交流"区域均设有投稿与反馈入口。投稿内容建议包含：所涉及的节点编号、核心观点、以及至少一段原文引用，便于编辑核对与排版。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="join">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>同好交流：把清冷师尊木马np读成自己的版本</h2>
+      <p>专题的生命力来自持续讨论。无论你想补充一个视角、指出一处矛盾，还是分享自己的阅读顺序，都可以从这里开始。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <h3>投稿解读</h3>
+        <p>把你对某个节点的理解写成短文，附上节点编号与引用段落，编辑会在核对后安排收录。</p>
+        <button class="btn btn-primary" id="openSubmit" type="button">打开投稿入口</button>
+      </article>
+      <article class="card">
+        <h3>问题反馈</h3>
+        <p>发现时间线矛盾、人物称谓不统一或错别字，欢迎直接提交，我们按季度集中修订。</p>
+        <button class="btn btn-soft" id="openReport" type="button">提交反馈</button>
+      </article>
+      <article class="card">
+        <h3>订阅更新</h3>
+        <p>留下邮箱，版本修订与新增节点上线时，你会在第一时间收到一次简短的更新提示。</p>
+        <button class="btn btn-soft" id="copyLink" type="button">复制本页链接</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>清冷师尊木马np</h4>
+        <p>一个围绕清冷师尊木马np展开的仙侠互动叙事专题，聚焦人物设定、多节点结构与阅读体验，持续记录每一次修订与讨论。</p>
+        <p>内容以虚构叙事为主，欢迎理性交流与建设性反馈。</p>
+      </div>
+      <div>
+        <h4>专题导航</h4>
+        <ul>
+          <li><a href="#world">世界观设定</a></li>
+          <li><a href="#cast">人物志档案</a></li>
+          <li><a href="#stories">剧情库检索</a></li>
+          <li><a href="#notes">深度解读</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">问题反馈</a></li>
+          <li><a href="#home">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 清冷师尊木马np专题组 · 内容持续修订中</span>
+      <span>最近更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalDesc">请写下你要补充的节点编号与核心观点，编辑会按序处理。</p>
+    <textarea id="modalContent" rows="5" placeholder="例如：节点 09 的余墨段落还可以补充师尊当时的心境转折……"></textarea>
+    <input type="text" id="modalContact" placeholder="联系方式（邮箱或昵称，可选）">
+    <div class="modal-foot">
+      <button class="btn btn-soft" id="modalCancel" type="button">取消</button>
+      <button class="btn btn-primary" id="modalSubmit" type="button">提交</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "清冷师尊木马np",
+  "alternateName": "清冷师尊木马np仙侠互动叙事专题",
+  "url": "https://example.com/qingleng-shizun-muma-np/",
+  "description": "清冷师尊木马np主题仙侠互动叙事专题，收录人物设定、多节点剧情分支、深度解读与同好交流内容。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "清冷师尊木马np专题组"
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "清冷师尊木马np中的np指的是什么？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "在本专题中，np指多节点并行的叙事结构，同一事件由不同角色视角分别呈现，读者需在节点之间对照阅读才能获得完整信息。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "为什么师尊沈砚清几乎不直接表达情绪？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "沈砚清的身份要求他在任何场合保持可预期性，因此把心意转译成动作而非语言，人物的厚度来自解读空间。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "几个剧情节点之间是否有固定的阅读顺序？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "节点编号为建议顺序而非强制顺序，独白类节点相对独立，抉择类节点建议在读过闭关十三年之后展开。"
+      }
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 目录';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 目录';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索与标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var stories = Array.prototype.slice.call(document.querySelectorAll('.story'));
+  var emptyState = document.getElementById('emptyState');
+  var filterNote = document.getElementById('filterNote');
+  var activeChip = '全部';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    stories.forEach(function(story){
+      var tags = (story.getAttribute('data-tags') || '');
+      var title = (story.getAttribute('data-title') || '') + ' ' + story.textContent;
+      var matchChip = (activeChip === '全部') || tags.indexOf(activeChip) > -1;
+      var matchText = (!q) || title.toLowerCase().indexOf(q) > -1;
+      var visible = matchChip && matchText;
+      story.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyState.classList.toggle('show', shown === 0);
+    var label = activeChip === '全部' ? '全部标签' : '「' + activeChip + '」标签';
+    filterNote.textContent = q
+      ? '在' + label + '中搜索「' + q + '」，共找到 ' + shown + ' 条剧情段落。'
+      : '当前展示' + label + '下的 ' + shown + ' 条剧情段落。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeChip = chip.getAttribute('data-chip');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 / 收藏 / 复制链接 / 展开讨论 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var b = btn.querySelector('b');
+      var n = parseInt(btn.getAttribute('data-count'), 10);
+      if(btn.classList.contains('liked')){
+        n -= 1;
+        btn.classList.remove('liked');
+        btn.innerHTML = '♡ 点赞 <b>' + n + '</b>';
+        showToast('已取消点赞');
+      }else{
+        n += 1;
+        btn.classList.add('liked');
+        btn.innerHTML = '♥ 已赞 <b>' + n + '</b>';
+        showToast('点赞成功，感谢支持');
+      }
+      btn.setAttribute('data-count', n);
+      return;
+    }
+
+    if(btn.classList.contains('save')){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入我的收藏' : '已取消收藏');
+      return;
+    }
+
+    if(btn.classList.contains('share')){
+      var url = location.href;
+      var done = function(){
+        showToast('链接已复制，快去分享吧');
+      };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      }else{
+        try{
+          var ta = document.createElement('textarea');
+          ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0';
+          document.body.appendChild(ta); ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          done();
+        }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      }
+      return;
+    }
+
+    if(btn.classList.contains('discuss')){
+      var box = btn.closest('.story').querySelector('.comments');
+      var open = box.classList.toggle('open');
+      btn.textContent = open ? '💬 收起讨论' : '💬 展开讨论';
+      return;
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      q.parentElement.classList.toggle('open');
+    });
+  });
+
+  /* 弹窗：投稿 / 反馈 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var modalContent = document.getElementById('modalContent');
+  var modalContact = document.getElementById('modalContact');
+  var lastFocus = null;
+
+  function openModal(title, desc){
+    lastFocus = document.activeElement;
+    modalTitle.textContent = title;
+    modalDesc.textContent = desc;
+    modalContent.value = '';
+    modalContact.value = '';
+    modal.classList.add('show');
+    modalContent.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    if(lastFocus) lastFocus.focus();
+  }
+  document.getElementById('openSubmit').addEventListener('click', function(){
+    openModal('投稿入口', '请写下你要补充的节点编号与核心观点，编辑会按序处理。');
+  });
+  document.getElementById('openReport').addEventListener('click', function(){
+    openModal('问题反馈', '请描述你发现的问题，例如时间线矛盾、称谓不统一或错别字所在位置。');
+  });
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  document.getElementById('modalSubmit').addEventListener('click', function(){
+    if(modalContent.value.trim().length < 5){
+      showToast('内容至少写 5 个字，方便我们核对');
+      modalContent.focus();
+      return;
+    }
+    closeModal();
+    showToast('提交成功，感谢你的参与');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+
+  /* 复制本页链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('本页链接已复制'); })
+        .catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        showToast('本页链接已复制');
+      }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航当前项高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('[data-nav]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + en.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
